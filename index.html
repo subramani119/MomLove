@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amma's Memory Book</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            /* Deep space dark blue */
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        /* Interactive Elements */
+        .interactive-card {
+            transition: transform 0.3s ease-out, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .interactive-card:hover {
+            transform: scale(1.02);
+            z-index: 10;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Particle Background */
+        .stars {
+            background-image:
+                radial-gradient(2px 2px at 20px 30px, #eee, rgba(0, 0, 0, 0)),
+                radial-gradient(2px 2px at 40px 70px, #fff, rgba(0, 0, 0, 0)),
+                radial-gradient(2px 2px at 50px 160px, #ddd, rgba(0, 0, 0, 0)),
+                radial-gradient(2px 2px at 90px 40px, #fff, rgba(0, 0, 0, 0)),
+                radial-gradient(2px 2px at 130px 80px, #fff, rgba(0, 0, 0, 0));
+            background-repeat: repeat;
+            background-size: 200px 200px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+
+<body class="relative min-h-screen">
+
+    <div class="stars"></div>
+
+    <!-- Main Container -->
+    <main class="container mx-auto px-4 py-12 space-y-32">
+
+        <!-- Hero Section -->
+        <section class="text-center relative py-20">
+            <div class="inline-block">
+                <h1
+                    class="text-5xl md:text-7xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-300 via-purple-300 to-pink-300 mb-6 drop-shadow-lg">
+                    உங்க அம்மா வ எப்போதுமே <br>உங்களோடு vechikanum-nu aasapadringala?
+                </h1>
+            </div>
+
+            <div class="mt-8 max-w-2xl mx-auto">
+                <p class="text-xl md:text-2xl text-slate-300 leading-relaxed">
+                    Unga Amma-oda குரல், கதை, Wisdom ellam Preserve panna oru Book.<br>
+                    <span class="text-white font-semibold">Oru Book, Aayiram Memories.</span>
+                </p>
+            </div>
+
+            <div class="mt-12">
+                <a href="#order"
+                    class="interactive-card inline-block bg-gradient-to-r from-pink-500 to-rose-600 text-white px-8 py-4 rounded-full text-lg font-bold shadow-lg hover:shadow-pink-500/50 transition-all transform hover:-translate-y-1">
+                    Order Now – Amma Will Love It!
+                </a>
+            </div>
+            <div class="mt-8 max-w-2xl mx-auto">
+                <p class="text-xl md:text-2xl text-slate-300 leading-relaxed">
+                    Warning : En Amma Kadhai releases free doses of oxytocin, the Love Hormone — with every page.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- The Problem -->
+        <section class="relative py-20 px-6 max-w-4xl mx-auto text-center" id="problem">
+            <div
+                class="interactive-card bg-white/5 backdrop-blur-sm border border-white/10 p-10 rounded-2xl shadow-2xl transition-all duration-500">
+                <h2 class="text-3xl md:text-5xl font-bold text-rose-300 mb-6">Gift Thedradhu Romba Kashtam...</h2>
+                <p class="text-lg md:text-xl text-slate-200 leading-relaxed">
+                    Ovvoru varushamum adhe saree, adhe sweet box. Amma “நல்லா இருக்கு” nu solluvanga, but manasula edho
+                    miss
+                    aagum.<br><br>
+                    <span class="font-semibold text-white">Unga love-ah express panna oru unique வழி வேணாமா? ❤️</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- About The Product (Solution) -->
+        <section class="relative py-20 px-6 max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12"
+            id="solution">
+            <div class="w-full md:w-1/2">
+                <!-- Placeholder for Book Image -->
+                <div
+                    class="bg-gradient-to-br from-indigo-500 to-purple-600 rounded-lg aspect-[3/4] shadow-2xl flex items-center justify-center relative overflow-hidden group">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-all"></div>
+                    <span class="text-white font-bold text-2xl opacity-50 rotate-90 tracking-widest">AMMA'S MEMORY
+                        BOOK</span>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 text-left">
+                <h2 class="text-3xl md:text-5xl font-bold text-blue-300 mb-6">Introducing:<br>The Amma Memory Book</h2>
+                <p class="text-lg md:text-xl text-slate-300 leading-relaxed mb-6">
+                    Idhu oru book illa… unga Amma-voda வாழ்க்கை நினைவுகள் ❤️
+                </p>
+                <p class="text-lg md:text-xl text-slate-300 leading-relaxed">
+                    Unga photos, chinna vayasu stories, and heartfelt messages ellam serthu oru beautiful hardcover
+                    book-a ready panrom.
+                </p>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+
+        <section class="relative py-20 px-6 max-w-6xl mx-auto" id="benefits">
+
+            <h2 class="text-2xl font-bold text-white mt-4 mb-10 text-center">
+                One Book gives you Three Benefits
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+
+                <!-- Image 1 -->
+                <div>
+                    <img src="./Assets/Images/mom.jpg" alt="Happy Mom" class="mx-auto w-64 h-auto rounded-xl mb-4">
+
+                    <p class="text-slate-400">
+                        “A healing experience for moms — <br>
+                        many MOMs felt proud and happy <br>
+                        for gifting them”
+                    </p>
+                </div>
+
+                <!-- Image 2 -->
+                <div>
+                    <img src="./Assets/Images/Elder.png" alt="Elders" class="mx-auto w-64 h-auto rounded-xl mb-4">
+
+                    <p class="text-slate-400">
+                        “Hear Amma’s voice forever — <br>
+                        whenever you open these pages.”
+                    </p>
+                </div>
+
+                <!-- Image 3 -->
+                <div>
+                    <img src="./Assets/Images/son.png" alt="Children" class="mx-auto w-64 h-auto rounded-xl mb-4">
+
+                    <p class="text-slate-400">
+                        “Give your children their Patti's <br>
+                        wisdom and heritage which they’ll <br>
+                        treasure.”
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Strengths -->
+        <section class="relative py-20 px-6 max-w-6xl mx-auto" id="strengths">
+            <h2 class="text-2xl font-bold text-white mt-4 mb-10 text-center">
+                How the Book feel to you & your mom
+            </h2><br>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+
+
+
+                <!-- Card 1 -->
+                <div
+                    class="interactive-card bg-gradient-to-b from-slate-800 to-slate-900 border border-slate-700 p-8 rounded-xl relative group">
+                    <div
+                        class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-rose-500 p-3 rounded-full shadow-lg text-2xl">
+                        ❤️</div>
+                    <h3 class="text-2xl font-bold text-white mt-4 mb-3">Emotional Touch</h3>
+                    <p class="text-slate-400">"Kandippa Amma kannula aanandha kanneer varum."</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="interactive-card bg-gradient-to-b from-slate-800 to-slate-900 border border-slate-700 p-8 rounded-xl relative group mt-12 md:mt-0">
+                    <div
+                        class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-amber-500 p-3 rounded-full shadow-lg text-2xl">
+                        💎</div>
+                    <h3 class="text-2xl font-bold text-white mt-4 mb-3">Lifetime Treasure</h3>
+                    <p class="text-slate-400">"Shelf-la vekura gift illa, manasula nikkura gift."</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="interactive-card bg-gradient-to-b from-slate-800 to-slate-900 border border-slate-700 p-8 rounded-xl relative group mt-6 md:mt-4">
+                    <div
+                        class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-blue-500 p-3 rounded-full shadow-lg text-2xl">
+                        ✨</div>
+                    <h3 class="text-2xl font-bold text-white mt-4 mb-3">Fully Customizable</h3>
+                    <p class="text-slate-400">"Unga stories, unga language."</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Testimonials -->
+        <section class="relative py-20 px-6 max-w-4xl mx-auto" id="testimonials">
+            <h2 class="text-3xl md:text-5xl font-bold text-center text-purple-300 mb-12">Anbana Varthaigal</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Review 1 -->
+                <div class="interactive-card bg-white/5 backdrop-blur-md border border-white/10 p-6 rounded-2xl">
+                    <p class="text-slate-300 italic mb-4">"Naan edhirpakave illa! En Amma book-a paathu romba emotional
+                        aaytanga. Best gift ever!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-r from-pink-400 to-purple-500"></div>
+                        <div>
+                            <p class="font-bold text-white">Karthik</p>
+                            <p class="text-xs text-slate-400">Chennai</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div
+                    class="interactive-card bg-white/5 backdrop-blur-md border border-white/10 p-6 rounded-2xl relative top-8 md:top-0">
+                    <p class="text-slate-300 italic mb-4">"Quality vera level. Saree vangi kuduthurundha kooda ivlo
+                        happy aayi iruka maataanga."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-r from-blue-400 to-teal-500"></div>
+                        <div>
+                            <p class="font-bold text-white">Priya</p>
+                            <p class="text-xs text-slate-400">Coimbatore</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="relative py-20 px-6 max-w-3xl mx-auto" id="faq">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-teal-300 mb-12">Sandeham Irruka?</h2>
+            <div class="space-y-6">
+
+                <div
+                    class="interactive-card bg-slate-800/50 border border-slate-700 p-6 rounded-xl hover:bg-slate-800 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-2">Delivery time evlo naal?</h3>
+                    <p class="text-slate-400">Order panna 5-7 days kula unga veetuku vandhudum.</p>
+                </div>
+
+                <div
+                    class="interactive-card bg-slate-800/50 border border-slate-700 p-6 rounded-xl hover:bg-slate-800 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-2">Photos eppadi anupuradhu?</h3>
+                    <p class="text-slate-400">WhatsApp la anupuna podhum, naanga design panniduvom.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="relative py-20 px-6 text-center" id="order">
+            <div class="inline-block">
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">Don't wait for a special occasion.<br><span
+                        class="text-rose-400">Amma is always special.</span></h2>
+            </div>
+
+            <div class="mt-8 mb-12">
+                <button
+                    class="interactive-card bg-white text-rose-600 px-8 py-4 rounded-full text-lg font-bold shadow-lg hover:shadow-white/20 transition-all transform hover:-translate-y-1"
+                    onclick="alert('Order functionality would open here!')">
+                    Create Her Book Now
+                </button>
+            </div>
+
+            <p class="text-slate-500 text-sm">Made with Love for Ammas everywhere.</p>
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
